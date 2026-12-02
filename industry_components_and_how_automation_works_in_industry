@@ -1,0 +1,249 @@
+### 1. What is Industrial Automation?
+
+- Industrial Automation means using machines, computers, sensors, controllers, and software to operate industrial processes with minimum human intervention.
+- Instead of a human manually controlling every machine, an automated system performs tasks according to programmed instructions.
+
+**Eg: Water Tank Filling**
+
+**Without automation:**
+1. A worker checks the water level.
+2. The worker switches ON the water pump.
+3. The worker waits until the tank is full.
+4. The worker switches OFF the pump.
+
+**With automation:**
+1. A sensor detects the water level.
+2. A controller receives the sensor information.
+3. The controller decides whether the pump should run.
+4. The pump automatically starts.
+5. When the tank becomes full, the controller stops the pump.
+
+---
+
+### Why do industries use automation?
+
+| Purpose | Explanation |
+| :--- | :--- |
+| **Productivity** | Produce more products in less time |
+| **Accuracy** | Reduce human errors |
+| **Safety** | Reduce human exposure to dangerous machinery |
+| **Efficiency** | Reduce unnecessary energy and resource usage |
+| **Reliability** | Maintain consistent operations |
+| **Monitoring** | Monitor machines and processes continuously |
+
+**Remember:** Industrial automation does not necessarily eliminate humans. Humans still program, supervise, maintain, and make important decisions.
+
+---
+
+### 2. What is a PLC?
+
+PLC stands for Programmable Logic Controller.
+
+A PLC is an industrial computer used to monitor inputs, execute programmed logic, and control outputs.
+
+In simple words:
+A PLC is the brain of an automated machine.
+
+#### What does a PLC do?
+A PLC performs three basic operations:
+1. Receives information from sensors.
+2. Processes that information using its program.
+3. Sends commands to actuators and other output devices.
+
+#### Example: Water tank
+Suppose we have a water tank with:
+- A low-level sensor.
+- A high-level sensor.
+- A water pump.
+- A PLC.
+
+The control logic could be:
+- If the water level is LOW → Start the pump.
+- If the water level is HIGH → Stop the pump.
+
+#### Main components of a PLC
+
+| Component | Function |
+| :--- | :--- |
+| **Power Supply** | Provides electrical power |
+| **CPU** | Executes the PLC program |
+| **Input Module** | Receives sensor signals |
+| **Output Module** | Sends control signals |
+| **Memory** | Stores the program and data |
+| **Communication Port** | Communicates with other devices |
+
+#### What is PLC programming?
+PLC programming means writing instructions that tell a machine what to do.
+
+Common PLC programming languages include:
+- Ladder Diagram (LD)
+- Function Block Diagram (FBD)
+- Structured Text (ST)
+- Sequential Function Chart (SFC)
+
+For beginners, start with Ladder Logic.
+
+---
+
+### 3. What is SCADA?
+
+SCADA stands for Supervisory Control and Data Acquisition.
+
+SCADA is a system used to monitor and supervise industrial processes from a central location.
+
+In simple words:
+PLC controls the machine. SCADA allows operators to monitor and supervise the machine from a computer.
+
+#### Example: Water treatment plant
+Imagine a water treatment plant has five water tanks in different locations.
+
+Without SCADA, workers may need to visit each location to check the water levels.
+
+With SCADA, an operator can sit in a control room and monitor:
+- Water levels in all five tanks.
+- Pump operating status.
+- Water pressure.
+- Temperature.
+- Equipment alarms.
+- Production information.
+
+The operator may also send commands to start or stop pumps, if the control system permits it.
+
+#### How does SCADA work?
+The basic working process:
+1. Sensors collect information from the industrial process.
+2. PLCs or RTUs receive the sensor information.
+3. Information travels through an industrial communication network.
+4. SCADA collects and displays the information.
+5. Operators monitor the process and issue supervisory commands.
+
+#### Important SCADA components
+
+| Component | Purpose |
+| :--- | :--- |
+| **SCADA Server** | Collects and manages process information |
+| **HMI** | Displays process information to operators |
+| **PLC** | Controls industrial equipment |
+| **RTU** | Collects field information and performs remote control |
+| **Communication Network** | Transfers information |
+| **Historian** | Stores historical process data |
+| **Alarm System** | Alerts operators about abnormal conditions |
+
+---
+
+### 4. What is a DCS?
+
+**DCS** stands for **Distributed Control System**.
+
+A Distributed Control System (DCS) is an integrated automation architecture where control intelligence is spread across multiple local controllers throughout a plant, all tied together by a single high-speed network and unified database. Controllers are distributed across the plant, but they are integrated into one system and allow manipulating the controllers with that one system.
+
+A DCS is an industrial control system that uses multiple controllers, placed around a plant, to control different parts of a process. Those controllers work together and are monitored from operator stations.
+
+DCS = Multiple distributed controllers + Communication network + Centralized monitoring and supervision.
+
+**In simple words:**
+A DCS shares control across a plant’s controllers, while operators can monitor the overall process from a control room.
+
+#### Example: Water treatment plant
+
+A treatment plant has several stages: filtering, chemical treatment, and storage.
+
+**Without a DCS:**
+1. Workers check each stage separately.
+2. They adjust pumps and valves at different locations.
+3. They have to coordinate changes across the process.
+
+**With a DCS:**
+1. Sensors measure conditions such as water flow, tank level, and pressure.
+2. Controllers manage equipment in different parts of the plant.
+3. The controllers share information over a network.
+4. Operators view the process on control-room screens.
+5. The controllers adjust pumps or valves according to their programmed logic.
+
+#### How does a DCS work?
+1. Sensors measure conditions in the process.
+2. Input modules send those measurements to controllers.
+3. Controllers compare measurements with target values, called **setpoints**.
+4. Controllers send commands to devices such as pumps and valves.
+5. Operator stations display the process and alert operators to problems.
+
+#### Important DCS components
+
+| Component | Function |
+| :--- | :--- |
+| **Controllers** | Run control logic for different parts of the process |
+| **Input/Output (I/O) Modules** | Connect sensors and equipment to the controllers |
+| **Operator Station / HMI** | Displays process information and lets operators supervise it |
+| **Engineering Station** | Used to configure and maintain the control system |
+| **Communication Network** | Lets controllers and stations exchange information |
+| **Historian** | Stores process data for later review |
+| **Alarm System** | Alerts operators to abnormal conditions |
+
+#### How is a DCS different from a PLC and SCADA?
+
+- **PLC:** Commonly controls a machine or a specific process.
+- **SCADA:** Commonly monitors and supervises equipment across remote or widely spread locations.
+- **DCS:** Commonly coordinates control across many connected parts of a plant.
+
+These systems can overlap, but they are often used this way in industry.
+
+**Remember:** In a DCS, control is distributed among controllers, while operators can view and supervise the wider process from a central control room.
+
+---
+
+### 5. What is SIS?
+
+SIS stands for Safety Instrumented System.
+
+A SIS is an independent system whose only job is to bring a process to a safe state when something dangerous happens.
+
+In simple words: the PLC/control system runs the process. The SIS protects people, equipment, and the environment if the process goes wrong.
+
+#### Example: Tank overflow
+
+Take the water tank from earlier, but now imagine it holds a flammable chemical.
+
+- **Normal control (PLC):** A level sensor tells the PLC to stop the pump when the tank is full.
+- What if the PLC fails or that sensor breaks? The tank could overflow and cause a fire or spill.
+- **With a SIS:**
+  - A separate high-high level sensor detects an extremely dangerous level.
+  - A separate safety controller (logic solver) receives the signal.
+  - It closes the inlet valve or stops the pump, even if the normal PLC has failed.
+
+---
+
+### 6. What is an RTU?
+
+RTU stands for Remote Terminal Unit.
+
+An RTU is an industrial electronic device used to collect data from remote locations and communicate with a control center.
+
+For example, a water company might have water pumping stations spread across a large geographical area. RTUs help monitor and control those remote stations.
+
+**Remember the difference:**
+- **PLC:** Controls machines and processes.
+- **SCADA:** Supervises and monitors industrial processes across locations.
+
+---
+
+### How a PLC Actually Runs a Program (Scan Cycle)
+
+#### PLC Scan Cycle Timing
+A PLC scan cycle is the repeated sequence a PLC follows to read its inputs, run its program, and update its outputs.
+
+A PLC continuously repeats its scan cycle. It does not wait for a sensor to send a signal. It keeps checking inputs, running its program, and updating outputs whether the sensors are ON or OFF.
+
+**One scan cycle** is the time it takes to complete one full sequence:
+
+`Read inputs → Run the program → Update outputs → Repeat`
+
+**Scan cycle time** tells us how long one scan takes.  
+**Scans per second** tells us how many scans happen in one second.
+
+| Scan cycle time | Approximate scans per second |
+| :--- | :--- |
+| **10 milliseconds** | **100 scans per second** |
+| **20 milliseconds** | **50 scans per second** |
+
+The PLC reads each sensor’s state during its input check. If a sensor changes just after that check, the PLC will usually notice the change during the next scan.
+** A scan cycle is the PLC’s repeated checking and updating process. Scan time is the time taken for one cycle.
